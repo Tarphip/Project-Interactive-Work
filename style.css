@@ -1,0 +1,69 @@
+/* 
+Tarphip
+December 1st, 2026
+This is the style script for my Final Project for this semester
+*/
+
+body {
+
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #151e40;
+      text-align: center;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+/*==========navigation============== */
+
+    nav {
+      background-color: #000000;
+      padding: 10px 0;
+     /*flexible box layout see: https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout */
+      display: flex;
+     /* align items along the main axis of a flex container */
+     /* see https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content */
+      justify-content: center;
+
+     /*define the spacing between rows and columns in layout models */
+     /* see https://developer.mozilla.org/en-US/docs/Web/CSS/gap*/
+      gap: 10px;
+    }
+
+/* default navigation */
+    nav button {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #60c6dd;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 16px;
+        
+     /* see https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius*/
+      border-radius: 5px;
+    }
+
+/* navigation button hover style */
+    nav button:hover {
+      background-color: #151e40;
+    }
+
+/* active page button */
+    nav button.active {
+      background-color: #0026ff;
+    }
+
+div {
+    text-align: left;
+}
+
+/*==========content============== */
+    .page {
+      display: none;
+      padding: 40px;
+    }
+
+    .page.active {
+      display: block;
+    }
